@@ -7,7 +7,7 @@ I'm interested in where engineering meets software: process engineering, data, a
 ---
 
 ### Tools & Tech
-`Python` · `MATLAB` · `JavaScript` · `Vercel` · `Excel` · `Git`
+`Python` · `MATLAB` · `JavaScript` · `Vercel` · `Excel` · `Git` · `C++`
 
 ---
 
