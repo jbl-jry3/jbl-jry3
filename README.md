@@ -7,7 +7,7 @@ I'm interested in applied AI, software and sustainable energy systems. This prof
 ---
 
 ### Tools & Tech
-`Excel`|
+`Excel`| `Prompt Engineering`
 
 ---
 
