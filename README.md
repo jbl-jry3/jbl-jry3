@@ -7,7 +7,7 @@ I'm interested in applied AI, software and sustainable energy systems. This prof
 ---
 
 ### Tools & Tech
-`Python` · `MATLAB` · `JavaScript` · `Vercel` · `Excel` · `Git` · `C++`
+`Excel`|
 
 ---
 
