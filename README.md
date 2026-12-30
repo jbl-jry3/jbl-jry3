@@ -2,7 +2,7 @@
 
 I'm a first-year **BEng Chemical Engineering** student at the **University of Bath**.
 
-I'm interested in where engineering meets software: process engineering, data, and using code and AI tools to make work faster and simpler. This profile is where I put the projects I build while learning.
+I'm interested in applied AI, software and sustainable energy systems. This profile is where I put the projects I build while learning.
 
 ---
 
